@@ -1,0 +1,47 @@
+[
+  {
+    "Algorithm":"XGBoost",
+    "Accuracy":1.0,
+    "Precision":1.0,
+    "Recall":1.0,
+    "F1-Score":1.0,
+    "ROC-AUC":1.0,
+    "Confusion Matrix":"TN=10000, FP=0, FN=0, TP=10000"
+  },
+  {
+    "Algorithm":"Random_Forest",
+    "Accuracy":1.0,
+    "Precision":1.0,
+    "Recall":1.0,
+    "F1-Score":1.0,
+    "ROC-AUC":1.0,
+    "Confusion Matrix":"TN=10000, FP=0, FN=0, TP=10000"
+  },
+  {
+    "Algorithm":"AdaBoost",
+    "Accuracy":1.0,
+    "Precision":1.0,
+    "Recall":1.0,
+    "F1-Score":1.0,
+    "ROC-AUC":1.0,
+    "Confusion Matrix":"TN=10000, FP=0, FN=0, TP=10000"
+  },
+  {
+    "Algorithm":"LightGBM",
+    "Accuracy":1.0,
+    "Precision":1.0,
+    "Recall":1.0,
+    "F1-Score":1.0,
+    "ROC-AUC":1.0,
+    "Confusion Matrix":"TN=10000, FP=0, FN=0, TP=10000"
+  },
+  {
+    "Algorithm":"CatBoost",
+    "Accuracy":1.0,
+    "Precision":1.0,
+    "Recall":1.0,
+    "F1-Score":1.0,
+    "ROC-AUC":1.0,
+    "Confusion Matrix":"TN=10000, FP=0, FN=0, TP=10000"
+  }
+]
