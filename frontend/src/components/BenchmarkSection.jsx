@@ -73,7 +73,7 @@ export default function BenchmarkSection() {
             3-Class ROC Curve Comparison (Safe vs Suspicious vs Phishing)
           </h3>
           <img
-            src="/roc_curve_3class_100k.png"
+            src="./roc_curve_3class_100k.png"
             alt="3-Class ROC Curve"
             className="mx-auto max-h-[420px] rounded-lg border border-slate-800"
           />
